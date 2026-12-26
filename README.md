@@ -4,7 +4,7 @@ I'm a software engineer who builds mobile applications and websites. I also prov
 
 ## Projects
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/t1-bridge-still.svg"><img src="assets/t1-bridge.svg" width="420" align="right" alt="A 3D laptop sending data to a chip marked T1, which lights up"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/t1-loader-still.svg"><img src="assets/t1-loader.svg" width="420" align="right" alt="A 3D laptop sending data to a chip marked T1, which lights up"></picture>
 
 ### [T1&nbsp;Loader](https://github.com/arlogics/t1-loader)
 
