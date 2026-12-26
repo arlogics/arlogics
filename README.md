@@ -1,6 +1,6 @@
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.svg"><img src="assets/banner.svg" width="100%" alt="Abdul Rahman Tahir, Software Engineer"></picture>
 
-I'm a software engineer working across mobile, connected devices and low-level systems. I build the interface people use, the services behind it and the code that talks to the hardware, and I care about software that is clear, dependable and easy to maintain.
+I'm a software engineer who builds mobile applications and websites. I also provide technical support for macOS and Windows, and I contribute to existing projects by fixing problems, adding features and helping to maintain them.
 
 ## Projects
 
@@ -11,9 +11,9 @@ I'm a software engineer working across mobile, connected devices and low-level s
 Starts a MacBook Pro's Apple T1 security chip when the Mac's own firmware no longer does.
 
 - Sends the chip its own signed startup file over USB
-- Works from macOS Tahoe, RecoveryOS and Boot Camp Windows
+- Works from macOS, RecoveryOS and Boot Camp Windows
 - Refuses files that belong to a different chip
-- Tested against a simulated T1, then on a real MacBook Pro
+- Tested on a real MacBook Pro (MacBook Pro 14,3)
 
 **Built with** C, Shell, PowerShell, Python, libirecovery
 
@@ -43,7 +43,6 @@ Security monitoring and incident management for Android.
 - Shows cameras, incidents and alerts in one place
 - Suggests the right department for each incident
 - Gives each role its own level of access
-- Next: automatic detection of fire, smoke, intrusion and falls
 
 **Built with** Java, CameraX, Firebase, MVVM
 
@@ -51,16 +50,17 @@ Security monitoring and incident management for Android.
 
 ## What I do
 
-- **Mobile engineering:** native Android apps with clean, accessible interfaces.
-- **Application architecture:** MVVM, the repository pattern and a clear separation of concerns.
-- **Backend integration:** authentication, real-time data, background work and role-based access.
-- **Systems and devices:** low-level USB tools, and firmware that links hardware to apps.
+- **Mobile applications:** I design and build Android apps, from the interface to the services behind it.
+- **Websites and design:** I design and build websites that are clear, responsive and easy to use.
+- **macOS and Windows support:** I diagnose problems and provide practical solutions on both systems.
+- **Existing projects:** I join projects already under way to fix bugs, add features and provide ongoing support.
 
 ## Technical skills
 
 <table>
-<tr><td><b>Languages</b></td><td>Java, C, C++, Python, Shell</td></tr>
+<tr><td><b>Languages</b></td><td>Java, C, C++, Python, PHP, Shell</td></tr>
 <tr><td><b>Mobile</b></td><td>Android SDK, Jetpack, Material 3</td></tr>
+<tr><td><b>Web</b></td><td>Flask (Python), Laravel (PHP)</td></tr>
 <tr><td><b>Backend and cloud</b></td><td>Firebase Authentication, Realtime Database, Cloud Storage</td></tr>
 <tr><td><b>Systems and embedded</b></td><td>USB device communication, ESP32, Arduino framework</td></tr>
 <tr><td><b>Tools</b></td><td>Git, GitHub, Gradle, Android Studio</td></tr>
@@ -74,4 +74,4 @@ Security monitoring and incident management for Android.
 
 ## Let's connect
 
-I'm open to collaborating on software projects, especially mobile, connected devices and systems work.
+If you need a mobile app, a website, technical support or an extra pair of hands on an existing project, I'd be glad to help. [Connect with me on LinkedIn](https://www.linkedin.com/in/abdul-rahman-tahir-a27149360/).
