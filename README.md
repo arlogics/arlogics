@@ -58,13 +58,13 @@ Security monitoring and incident management for Android.
 
 ## Technical skills
 
-| | |
-|:--|:--|
-| **Languages** | Java, C, C++, Python, Shell |
-| **Mobile** | Android SDK, Jetpack, Material 3 |
-| **Backend and cloud** | Firebase Authentication, Realtime Database, Cloud Storage |
-| **Systems and embedded** | USB device communication, ESP32, Arduino framework |
-| **Tools** | Git, GitHub, Gradle, Android Studio |
+<table>
+<tr><td><b>Languages</b></td><td>Java, C, C++, Python, Shell</td></tr>
+<tr><td><b>Mobile</b></td><td>Android SDK, Jetpack, Material 3</td></tr>
+<tr><td><b>Backend and cloud</b></td><td>Firebase Authentication, Realtime Database, Cloud Storage</td></tr>
+<tr><td><b>Systems and embedded</b></td><td>USB device communication, ESP32, Arduino framework</td></tr>
+<tr><td><b>Tools</b></td><td>Git, GitHub, Gradle, Android Studio</td></tr>
+</table>
 
 ## How I work
 
