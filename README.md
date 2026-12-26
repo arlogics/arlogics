@@ -6,7 +6,7 @@ I'm a software engineer who builds mobile applications and websites. I also prov
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/t1-bridge-still.svg"><img src="assets/t1-bridge.svg" width="420" align="right" alt="A 3D laptop sending data to a chip marked T1, which lights up"></picture>
 
-### T1&nbsp;Bridge
+### T1&nbsp;Loader
 
 Starts a MacBook Pro's Apple T1 security chip when the Mac's own firmware no longer does.
 
